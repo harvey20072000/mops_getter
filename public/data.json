@@ -1,6 +1,6 @@
 {
   "meta": {
-    "run_at_tw": "2026-12-25 09:32:26",
+    "run_at_tw": "2026-12-25 16:37:24",
     "query": {
       "year": "115",
       "month": "12",
@@ -32,10 +32,10 @@
         "公司債"
       ],
       "detail_params": {
-        "enterDate": "1151223",
         "marketKind": "sii",
         "companyId": "2891",
-        "serialNumber": 1
+        "serialNumber": 1,
+        "enterDate": "1151223"
       },
       "detail": {
         "code": 200,
@@ -111,9 +111,9 @@
           ],
           "companyAbbreviation": "中信金"
         },
-        "datetime": "115/12/25 09:32:27"
+        "datetime": "115/12/25 16:37:25"
       },
-      "fetched_at_tw": "2026-12-25 09:32:26"
+      "fetched_at_tw": "2026-12-25 16:37:24"
     },
     {
       "key": "1151224|sii|2891|4",
@@ -126,10 +126,10 @@
         "公司債"
       ],
       "detail_params": {
-        "enterDate": "1151224",
         "marketKind": "sii",
         "companyId": "2891",
-        "serialNumber": 4
+        "serialNumber": 4,
+        "enterDate": "1151224"
       },
       "detail": {
         "code": 200,
@@ -205,9 +205,9 @@
           ],
           "companyAbbreviation": "中信金"
         },
-        "datetime": "115/12/25 09:32:28"
+        "datetime": "115/12/25 16:37:26"
       },
-      "fetched_at_tw": "2026-12-25 09:32:26"
+      "fetched_at_tw": "2026-12-25 16:37:24"
     },
     {
       "key": "1151224|sii|4958|2",
@@ -220,10 +220,10 @@
         "機器設備"
       ],
       "detail_params": {
-        "enterDate": "1151224",
         "marketKind": "sii",
         "companyId": "4958",
-        "serialNumber": 2
+        "serialNumber": 2,
+        "enterDate": "1151224"
       },
       "detail": {
         "code": 200,
@@ -299,9 +299,9 @@
           ],
           "companyAbbreviation": "臻鼎-KY"
         },
-        "datetime": "115/12/25 09:32:29"
+        "datetime": "115/12/25 16:37:26"
       },
-      "fetched_at_tw": "2026-12-25 09:32:26"
+      "fetched_at_tw": "2026-12-25 16:37:24"
     },
     {
       "key": "1151224|sii|4958|3",
@@ -314,10 +314,10 @@
         "機器設備"
       ],
       "detail_params": {
-        "enterDate": "1151224",
         "marketKind": "sii",
         "companyId": "4958",
-        "serialNumber": 3
+        "serialNumber": 3,
+        "enterDate": "1151224"
       },
       "detail": {
         "code": 200,
@@ -393,9 +393,9 @@
           ],
           "companyAbbreviation": "臻鼎-KY"
         },
-        "datetime": "115/12/25 09:32:30"
+        "datetime": "115/12/25 16:37:27"
       },
-      "fetched_at_tw": "2026-12-25 09:32:26"
+      "fetched_at_tw": "2026-12-25 16:37:24"
     },
     {
       "key": "1151224|sii|3189|1",
@@ -408,10 +408,10 @@
         "機器設備"
       ],
       "detail_params": {
-        "enterDate": "1151224",
         "marketKind": "sii",
         "companyId": "3189",
-        "serialNumber": 1
+        "serialNumber": 1,
+        "enterDate": "1151224"
       },
       "detail": {
         "code": 200,
@@ -487,9 +487,9 @@
           ],
           "companyAbbreviation": "景碩"
         },
-        "datetime": "115/12/25 09:32:32"
+        "datetime": "115/12/25 16:37:28"
       },
-      "fetched_at_tw": "2026-12-25 09:32:26"
+      "fetched_at_tw": "2026-12-25 16:37:24"
     },
     {
       "key": "1151224|otc|6160|1",
@@ -502,10 +502,10 @@
         "現金增資"
       ],
       "detail_params": {
-        "enterDate": "1151224",
         "marketKind": "otc",
         "companyId": "6160",
-        "serialNumber": 1
+        "serialNumber": 1,
+        "enterDate": "1151224"
       },
       "detail": {
         "code": 200,
@@ -581,9 +581,9 @@
           ],
           "companyAbbreviation": "欣技"
         },
-        "datetime": "115/12/25 09:32:33"
+        "datetime": "115/12/25 16:37:28"
       },
-      "fetched_at_tw": "2026-12-25 09:32:26"
+      "fetched_at_tw": "2026-12-25 16:37:24"
     },
     {
       "key": "1151224|rotc|6659|1",
@@ -596,10 +596,10 @@
         "庫藏股"
       ],
       "detail_params": {
-        "enterDate": "1151224",
         "marketKind": "rotc",
         "companyId": "6659",
-        "serialNumber": 1
+        "serialNumber": 1,
+        "enterDate": "1151224"
       },
       "detail": {
         "code": 200,
@@ -675,9 +675,9 @@
           ],
           "companyAbbreviation": "天明製藥"
         },
-        "datetime": "115/12/25 09:32:34"
+        "datetime": "115/12/25 16:37:29"
       },
-      "fetched_at_tw": "2026-12-25 09:32:26"
+      "fetched_at_tw": "2026-12-25 16:37:24"
     }
   ]
 }
