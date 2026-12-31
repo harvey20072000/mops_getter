@@ -1,6 +1,6 @@
 {
   "meta": {
-    "run_at_tw": "2026-12-31 03:04:24",
+    "run_at_tw": "2026-12-31 08:34:09",
     "query": {
       "year": "115",
       "month": "12",
@@ -18,7 +18,7 @@
       "庫藏股"
     ],
     "matched_count": 11,
-    "new_matched_count": 2
+    "new_matched_count": 0
   },
   "items": [
     {
@@ -32,10 +32,10 @@
         "公司債"
       ],
       "detail_params": {
-        "marketKind": "sii",
         "companyId": "2891",
-        "serialNumber": 1,
-        "enterDate": "1151230"
+        "marketKind": "sii",
+        "enterDate": "1151230",
+        "serialNumber": 1
       },
       "detail": {
         "code": 200,
@@ -111,9 +111,9 @@
           ],
           "companyAbbreviation": "中信金"
         },
-        "datetime": "115/12/31 03:04:26"
+        "datetime": "115/12/31 08:34:12"
       },
-      "fetched_at_tw": "2026-12-31 03:04:24"
+      "fetched_at_tw": "2026-12-31 08:34:09"
     },
     {
       "key": "1151230|sii|2520|4",
@@ -126,10 +126,10 @@
         "庫藏股"
       ],
       "detail_params": {
-        "marketKind": "sii",
         "companyId": "2520",
-        "serialNumber": 4,
-        "enterDate": "1151230"
+        "marketKind": "sii",
+        "enterDate": "1151230",
+        "serialNumber": 4
       },
       "detail": {
         "code": 200,
@@ -205,9 +205,9 @@
           ],
           "companyAbbreviation": "冠德"
         },
-        "datetime": "115/12/31 03:04:26"
+        "datetime": "115/12/31 08:34:13"
       },
-      "fetched_at_tw": "2026-12-31 03:04:24"
+      "fetched_at_tw": "2026-12-31 08:34:09"
     },
     {
       "key": "1151230|otc|6612|2",
@@ -220,10 +220,10 @@
         "庫藏股"
       ],
       "detail_params": {
-        "marketKind": "otc",
         "companyId": "6612",
-        "serialNumber": 2,
-        "enterDate": "1151230"
+        "marketKind": "otc",
+        "enterDate": "1151230",
+        "serialNumber": 2
       },
       "detail": {
         "code": 200,
@@ -299,9 +299,9 @@
           ],
           "companyAbbreviation": "奈米醫材"
         },
-        "datetime": "115/12/31 03:04:27"
+        "datetime": "115/12/31 08:34:15"
       },
-      "fetched_at_tw": "2026-12-31 03:04:24"
+      "fetched_at_tw": "2026-12-31 08:34:09"
     },
     {
       "key": "1151230|otc|8444|1",
@@ -314,10 +314,10 @@
         "自結合併"
       ],
       "detail_params": {
-        "marketKind": "otc",
         "companyId": "8444",
-        "serialNumber": 1,
-        "enterDate": "1151230"
+        "marketKind": "otc",
+        "enterDate": "1151230",
+        "serialNumber": 1
       },
       "detail": {
         "code": 200,
@@ -393,9 +393,9 @@
           ],
           "companyAbbreviation": "綠河-KY"
         },
-        "datetime": "115/12/31 03:04:28"
+        "datetime": "115/12/31 08:34:15"
       },
-      "fetched_at_tw": "2026-12-31 03:04:24"
+      "fetched_at_tw": "2026-12-31 08:34:09"
     },
     {
       "key": "1151230|otc|6725|1",
@@ -408,10 +408,10 @@
         "現金增資"
       ],
       "detail_params": {
-        "marketKind": "otc",
         "companyId": "6725",
-        "serialNumber": 1,
-        "enterDate": "1151230"
+        "marketKind": "otc",
+        "enterDate": "1151230",
+        "serialNumber": 1
       },
       "detail": {
         "code": 200,
@@ -487,9 +487,9 @@
           ],
           "companyAbbreviation": "矽科宏晟"
         },
-        "datetime": "115/12/31 03:04:29"
+        "datetime": "115/12/31 08:34:16"
       },
-      "fetched_at_tw": "2026-12-31 03:04:24"
+      "fetched_at_tw": "2026-12-31 08:34:09"
     },
     {
       "key": "1151230|otc|6620|1",
@@ -502,10 +502,10 @@
         "庫藏股"
       ],
       "detail_params": {
-        "marketKind": "otc",
         "companyId": "6620",
-        "serialNumber": 1,
-        "enterDate": "1151230"
+        "marketKind": "otc",
+        "enterDate": "1151230",
+        "serialNumber": 1
       },
       "detail": {
         "code": 200,
@@ -581,9 +581,9 @@
           ],
           "companyAbbreviation": "漢達"
         },
-        "datetime": "115/12/31 03:04:29"
+        "datetime": "115/12/31 08:34:17"
       },
-      "fetched_at_tw": "2026-12-31 03:04:24"
+      "fetched_at_tw": "2026-12-31 08:34:09"
     },
     {
       "key": "1151230|rotc|4431|2",
@@ -596,10 +596,10 @@
         "庫藏股"
       ],
       "detail_params": {
-        "marketKind": "rotc",
         "companyId": "4431",
-        "serialNumber": 2,
-        "enterDate": "1151230"
+        "marketKind": "rotc",
+        "enterDate": "1151230",
+        "serialNumber": 2
       },
       "detail": {
         "code": 200,
@@ -675,9 +675,9 @@
           ],
           "companyAbbreviation": "敏成健康"
         },
-        "datetime": "115/12/31 03:04:30"
+        "datetime": "115/12/31 08:34:17"
       },
-      "fetched_at_tw": "2026-12-31 03:04:24"
+      "fetched_at_tw": "2026-12-31 08:34:09"
     },
     {
       "key": "1151230|rotc|6842|2",
@@ -690,10 +690,10 @@
         "現金增資"
       ],
       "detail_params": {
-        "marketKind": "rotc",
         "companyId": "6842",
-        "serialNumber": 2,
-        "enterDate": "1151230"
+        "marketKind": "rotc",
+        "enterDate": "1151230",
+        "serialNumber": 2
       },
       "detail": {
         "code": 200,
@@ -769,9 +769,9 @@
           ],
           "companyAbbreviation": "瑞宇"
         },
-        "datetime": "115/12/31 03:04:31"
+        "datetime": "115/12/31 08:34:18"
       },
-      "fetched_at_tw": "2026-12-31 03:04:24"
+      "fetched_at_tw": "2026-12-31 08:34:09"
     },
     {
       "key": "1151230|rotc|6748|1",
@@ -784,10 +784,10 @@
         "現金增資"
       ],
       "detail_params": {
-        "marketKind": "rotc",
         "companyId": "6748",
-        "serialNumber": 1,
-        "enterDate": "1151230"
+        "marketKind": "rotc",
+        "enterDate": "1151230",
+        "serialNumber": 1
       },
       "detail": {
         "code": 200,
@@ -863,9 +863,9 @@
           ],
           "companyAbbreviation": "亞果生醫"
         },
-        "datetime": "115/12/31 03:04:31"
+        "datetime": "115/12/31 08:34:19"
       },
-      "fetched_at_tw": "2026-12-31 03:04:24"
+      "fetched_at_tw": "2026-12-31 08:34:09"
     },
     {
       "key": "1151230|rotc|6483|1",
@@ -878,10 +878,10 @@
         "現金增資"
       ],
       "detail_params": {
-        "marketKind": "rotc",
         "companyId": "6483",
-        "serialNumber": 1,
-        "enterDate": "1151230"
+        "marketKind": "rotc",
+        "enterDate": "1151230",
+        "serialNumber": 1
       },
       "detail": {
         "code": 200,
@@ -957,9 +957,9 @@
           ],
           "companyAbbreviation": "原創生醫"
         },
-        "datetime": "115/12/31 03:04:32"
+        "datetime": "115/12/31 08:34:20"
       },
-      "fetched_at_tw": "2026-12-31 03:04:24"
+      "fetched_at_tw": "2026-12-31 08:34:09"
     },
     {
       "key": "1151230|rotc|6483|2",
@@ -972,10 +972,10 @@
         "現金增資"
       ],
       "detail_params": {
-        "marketKind": "rotc",
         "companyId": "6483",
-        "serialNumber": 2,
-        "enterDate": "1151230"
+        "marketKind": "rotc",
+        "enterDate": "1151230",
+        "serialNumber": 2
       },
       "detail": {
         "code": 200,
@@ -1051,9 +1051,9 @@
           ],
           "companyAbbreviation": "原創生醫"
         },
-        "datetime": "115/12/31 03:04:32"
+        "datetime": "115/12/31 08:34:20"
       },
-      "fetched_at_tw": "2026-12-31 03:04:24"
+      "fetched_at_tw": "2026-12-31 08:34:09"
     }
   ]
 }
