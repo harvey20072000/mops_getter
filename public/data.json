@@ -1,6 +1,6 @@
 {
   "meta": {
-    "run_at_tw": "2027-01-01 05:48:42",
+    "run_at_tw": "2027-01-01 10:28:15",
     "query": {
       "year": "116",
       "month": "1",
@@ -32,10 +32,10 @@
         "機器設備"
       ],
       "detail_params": {
-        "companyId": "4958",
-        "serialNumber": 3,
+        "marketKind": "sii",
         "enterDate": "1151231",
-        "marketKind": "sii"
+        "serialNumber": 3,
+        "companyId": "4958"
       },
       "detail": {
         "code": 200,
@@ -111,9 +111,9 @@
           ],
           "companyAbbreviation": "臻鼎-KY"
         },
-        "datetime": "116/01/01 05:48:43"
+        "datetime": "116/01/01 10:28:17"
       },
-      "fetched_at_tw": "2027-01-01 05:48:42"
+      "fetched_at_tw": "2027-01-01 10:28:15"
     },
     {
       "key": "1151231|sii|2317|1",
@@ -126,10 +126,10 @@
         "公司債"
       ],
       "detail_params": {
-        "companyId": "2317",
-        "serialNumber": 1,
+        "marketKind": "sii",
         "enterDate": "1151231",
-        "marketKind": "sii"
+        "serialNumber": 1,
+        "companyId": "2317"
       },
       "detail": {
         "code": 200,
@@ -205,9 +205,9 @@
           ],
           "companyAbbreviation": "鴻海"
         },
-        "datetime": "116/01/01 05:48:43"
+        "datetime": "116/01/01 10:28:17"
       },
-      "fetched_at_tw": "2027-01-01 05:48:42"
+      "fetched_at_tw": "2027-01-01 10:28:15"
     },
     {
       "key": "1151231|sii|3189|1",
@@ -220,10 +220,10 @@
         "機器設備"
       ],
       "detail_params": {
-        "companyId": "3189",
-        "serialNumber": 1,
+        "marketKind": "sii",
         "enterDate": "1151231",
-        "marketKind": "sii"
+        "serialNumber": 1,
+        "companyId": "3189"
       },
       "detail": {
         "code": 200,
@@ -299,9 +299,9 @@
           ],
           "companyAbbreviation": "景碩"
         },
-        "datetime": "116/01/01 05:48:44"
+        "datetime": "116/01/01 10:28:18"
       },
-      "fetched_at_tw": "2027-01-01 05:48:42"
+      "fetched_at_tw": "2027-01-01 10:28:15"
     },
     {
       "key": "1151231|otc|5321|1",
@@ -314,10 +314,10 @@
         "自結合併"
       ],
       "detail_params": {
-        "companyId": "5321",
-        "serialNumber": 1,
+        "marketKind": "otc",
         "enterDate": "1151231",
-        "marketKind": "otc"
+        "serialNumber": 1,
+        "companyId": "5321"
       },
       "detail": {
         "code": 200,
@@ -393,9 +393,9 @@
           ],
           "companyAbbreviation": "美而快"
         },
-        "datetime": "116/01/01 05:48:45"
+        "datetime": "116/01/01 10:28:19"
       },
-      "fetched_at_tw": "2027-01-01 05:48:42"
+      "fetched_at_tw": "2027-01-01 10:28:15"
     },
     {
       "key": "1151231|otc|4804|1",
@@ -408,10 +408,10 @@
         "私募普通股"
       ],
       "detail_params": {
-        "companyId": "4804",
-        "serialNumber": 1,
+        "marketKind": "otc",
         "enterDate": "1151231",
-        "marketKind": "otc"
+        "serialNumber": 1,
+        "companyId": "4804"
       },
       "detail": {
         "code": 200,
@@ -487,9 +487,9 @@
           ],
           "companyAbbreviation": "大略-KY"
         },
-        "datetime": "116/01/01 05:48:45"
+        "datetime": "116/01/01 10:28:19"
       },
-      "fetched_at_tw": "2027-01-01 05:48:42"
+      "fetched_at_tw": "2027-01-01 10:28:15"
     },
     {
       "key": "1151230|otc|3522|1",
@@ -502,10 +502,10 @@
         "自結合併"
       ],
       "detail_params": {
-        "companyId": "3522",
-        "serialNumber": 1,
+        "marketKind": "otc",
         "enterDate": "1151230",
-        "marketKind": "otc"
+        "serialNumber": 1,
+        "companyId": "3522"
       },
       "detail": {
         "code": 200,
@@ -581,9 +581,9 @@
           ],
           "companyAbbreviation": "御嵿"
         },
-        "datetime": "116/01/01 05:48:46"
+        "datetime": "116/01/01 10:28:20"
       },
-      "fetched_at_tw": "2027-01-01 05:48:42"
+      "fetched_at_tw": "2027-01-01 10:28:15"
     }
   ]
 }
